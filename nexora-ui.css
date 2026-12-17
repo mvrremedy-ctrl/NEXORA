@@ -190,3 +190,7 @@ input,button{font-family:inherit}
 :root[data-accent="blue"] .primary,:root[data-accent="blue"] .btn.primary,:root[data-accent="blue"] .btn:not(.secondary){background:var(--accent)!important;border-color:var(--accent)!important;}
 :root[data-accent="green"] .primary,:root[data-accent="green"] .btn.primary,:root[data-accent="green"] .btn:not(.secondary){background:var(--accent)!important;border-color:var(--accent)!important;}
 :root[data-accent="red"] .primary,:root[data-accent="red"] .btn.primary,:root[data-accent="red"] .btn:not(.secondary){background:var(--accent)!important;border-color:var(--accent)!important;}
+
+/* Transparent geometric N symbol in site headers */
+.mark{display:block!important;object-fit:contain!important;background:transparent!important;clip-path:none!important;border:0!important;border-radius:0!important;width:34px!important;height:34px!important;flex:0 0 34px!important;padding:0!important;margin:0!important}
+.brand-mark{display:block!important;object-fit:contain!important;width:36px!important;height:36px!important;flex:0 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important}
