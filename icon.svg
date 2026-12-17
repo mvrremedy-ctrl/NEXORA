@@ -5,5 +5,5 @@
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="#08080d"/>
-  <path fill="url(#n)" d="M112 400V112h88l200 208V112h-88v128L200 112h-88v288h88V272l112 128h88L200 192v208z"/>
+  <path fill="url(#n)" d="M112 400 L112 112 L200 112 L312 288 L312 112 L400 112 L400 400 L312 400 L200 224 L200 400 Z"/>
 </svg>
