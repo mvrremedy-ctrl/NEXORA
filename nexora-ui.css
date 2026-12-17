@@ -83,3 +83,40 @@ input,button{font-family:inherit}
     pointer-events: auto !important;
   }
 }
+
+
+/* Definitive mobile dropdown: closed by default, opened only by the Menu button. */
+@media screen and (max-width:760px){
+  header .wrap.nav{position:relative!important;flex-wrap:nowrap!important}
+  header .wrap.nav > nav#links{
+    display:none!important;
+    position:absolute!important;
+    top:calc(100% + 10px)!important;
+    left:0!important;right:0!important;width:100%!important;
+    flex-direction:column!important;align-items:stretch!important;
+    flex-wrap:nowrap!important;gap:4px!important;
+    padding:12px 16px!important;margin:0!important;
+    overflow:visible!important;
+    background:#100d18!important;border:1px solid #39264f!important;
+    border-radius:14px!important;box-shadow:0 18px 44px #000b!important;
+    z-index:100!important;
+  }
+  header .wrap.nav > nav#links.open{display:flex!important}
+  header .wrap.nav > nav#links:not(.open){visibility:hidden!important;pointer-events:none!important}
+  header .wrap.nav > nav#links.open{visibility:visible!important;pointer-events:auto!important}
+  header .wrap.nav > nav#links a{display:block!important;width:100%!important;padding:10px 2px!important}
+  header .wrap.nav .menu{display:block!important;flex:none!important}
+}
+/* NEXORA signature mark */
+.mark{
+  position:relative!important;overflow:hidden!important;
+  width:38px!important;height:38px!important;border-radius:12px!important;
+  background:linear-gradient(145deg,#c77bff 0%,#873dff 48%,#4b1cb5 100%)!important;
+  box-shadow:0 5px 22px #873dff55,inset 0 1px 0 #ffffff55!important;
+  color:transparent!important;font-size:0!important;
+}
+.mark:before{
+  content:"";display:block;width:21px;height:22px;
+  background:linear-gradient(180deg,#fff,#e9d8ff);
+  clip-path:polygon(0 0,27% 0,73% 62%,73% 0,100% 0,100% 100%,73% 100%,27% 38%,27% 100%,0 100%);
+}
