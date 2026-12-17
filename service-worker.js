@@ -1,4 +1,4 @@
-const CACHE_NAME = "nexora-shell-v7";
+const CACHE_NAME = "nexora-shell-v8";
 const CORE_FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./about.html", "./ventures.html", "./account.html", "./notifications.html", "./contact.html", "./apps.html", "./auth-nav.js"];
 self.addEventListener("install", event => { event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_FILES))); self.skipWaiting(); });
 self.addEventListener("activate", event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))))); self.clients.claim(); });
