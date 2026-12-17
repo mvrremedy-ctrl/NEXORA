@@ -191,3 +191,38 @@ input,button{font-family:inherit}
 :root[data-accent="green"] .primary,:root[data-accent="green"] .btn.primary,:root[data-accent="green"] .btn:not(.secondary){background:var(--accent)!important;border-color:var(--accent)!important;}
 :root[data-accent="red"] .primary,:root[data-accent="red"] .btn.primary,:root[data-accent="red"] .btn:not(.secondary){background:var(--accent)!important;border-color:var(--accent)!important;}
 
+
+
+/* Unified NEXORA identity: use the original clean geometric N everywhere. */
+.brand .mark,
+.brand-mark {
+  width:38px!important;
+  height:38px!important;
+  min-width:38px!important;
+  flex:0 0 38px!important;
+  display:inline-block!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  clip-path:none!important;
+  background:transparent url("./nexora-mark.svg") center/contain no-repeat!important;
+  box-shadow:none!important;
+  color:transparent!important;
+  font-size:0!important;
+  line-height:0!important;
+  overflow:hidden!important;
+}
+.brand .mark::before,
+.brand-mark::before {
+  content:none!important;
+  display:none!important;
+}
+.orbit-core {
+  width:108px!important;
+  height:108px!important;
+  border-radius:0!important;
+  background:transparent url("./nexora-mark.svg") center/contain no-repeat!important;
+  box-shadow:none!important;
+  color:transparent!important;
+  font-size:0!important;
+}
