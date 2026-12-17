@@ -1,0 +1,36 @@
+/* NEXORA shared design system — consistent across every page */
+:root{--bg:#08080d!important;--panel:#12111b!important;--panel2:#191625!important;--text:#f6f3fc!important;--muted:#aaa4b8!important;--purple:#914cff!important;--line:#2b2638!important;--max:1120px}
+html{background:var(--bg);scroll-behavior:smooth}
+body{background-color:var(--bg)!important;color:var(--text)!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+a{transition:color .18s ease,border-color .18s ease}
+header{min-height:72px!important;height:auto!important;padding:0!important;border-bottom:1px solid #ffffff12!important;background:rgba(8,8,13,.94)!important;backdrop-filter:blur(18px);position:sticky;top:0;z-index:30}
+header>.wrap,header .wrap{width:min(1120px,calc(100% - 40px))!important;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{display:inline-flex!important;align-items:center;gap:11px!important;color:#fff!important;font-weight:850!important;letter-spacing:.17em!important;font-size:15px!important;white-space:nowrap}
+.mark{width:34px!important;height:34px!important;flex:none;border-radius:10px!important;display:inline-grid!important;place-items:center!important;margin:0!important;color:white!important;background:linear-gradient(140deg,#c04cff,#641cff)!important;clip-path:none!important;font-size:21px!important}
+.links,header nav{display:flex;align-items:center;gap:clamp(10px,1.7vw,22px)!important;flex-wrap:wrap;margin:0!important;padding:0!important;color:#c5c0cf!important;font-size:13px!important}
+.links a,header nav a{color:#aaa4b8!important;padding:8px 0!important;white-space:nowrap}
+.links a:hover,header nav a:hover,.links a.current{color:#fff!important}
+.links a.current:after{bottom:0!important}
+.nav-actions{display:flex;align-items:center;gap:9px}
+.btn{border-radius:10px!important;font-weight:700!important;transition:transform .18s,border-color .18s,background .18s}
+.btn:hover{transform:translateY(-1px)}
+main{min-height:60vh}
+footer{background:#08080d!important;border-top:1px solid #ffffff12!important;color:#817c8e!important}
+footer .wrap{width:min(1120px,calc(100% - 40px))!important}
+.panel,.card,.home-card{box-shadow:0 12px 36px #00000018}
+input,button{font-family:inherit}
+@media(max-width:760px){
+ header>.wrap,header .wrap{padding:12px 0!important;gap:12px}
+ header nav,.links{width:100%;justify-content:flex-start;gap:8px 16px!important;overflow-x:auto;flex-wrap:nowrap!important;padding:0 0 5px!important}
+ header nav a,.links a{font-size:12px!important}
+}
+@media(max-width:420px){header .wrap,header>.wrap,footer .wrap{width:calc(100% - 28px)!important}}
+/* Member workspace uses the same NEXORA palette and geometry */
+.shell{background:var(--bg)}
+.sidebar{background:#0b0a12!important;border-color:#ffffff12!important}
+.brand-mark{border-radius:10px!important;background:linear-gradient(140deg,#c04cff33,#641cff22)!important;border-color:#914cff66!important;color:#d9bdff!important}
+.nav a.active,.nav a:hover{background:#1b1427!important;box-shadow:inset 2px 0 #914cff!important}
+.nav-icon,.eyebrow{color:#bd8aff!important}
+.account-card{border-color:#3b2b51!important;background:linear-gradient(110deg,#211632,#15111f 65%,#171323)!important}
+.card{border-radius:16px!important}
+@media(max-width:900px){.sidebar{background:#0b0a12!important}}
