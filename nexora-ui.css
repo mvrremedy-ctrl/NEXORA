@@ -64,3 +64,22 @@ input,button{font-family:inherit}
   header nav.open,.links.open{display:flex!important}
   header nav a,.links a{width:100%;padding:9px 0!important;font-size:14px!important}
 }
+
+
+/* Hard override for the mobile dropdown; the nav is hidden unless explicitly opened. */
+@media screen and (max-width: 760px) {
+  header .nav > nav#links,
+  header .nav > .links { display: none !important; }
+  header .nav > nav#links.open,
+  header .nav > .links.open { display: flex !important; }
+  header .nav > nav#links:not(.open),
+  header .nav > .links:not(.open) {
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+  header .nav > nav#links.open,
+  header .nav > .links.open {
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+}
