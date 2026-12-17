@@ -226,3 +226,12 @@ input,button{font-family:inherit}
   color:transparent!important;
   font-size:0!important;
 }
+
+/* Unified clean NEXORA N logo */
+.mark,.brand-mark,.orbit-core{
+  background:transparent url("./nexora-mark.svg") center/contain no-repeat!important;
+  border:0!important;box-shadow:none!important;clip-path:none!important;
+  color:transparent!important;font-size:0!important;
+}
+.mark:before,.mark:after,.brand-mark:before,.brand-mark:after,
+.orbit-core:before,.orbit-core:after{content:none!important;display:none!important}
