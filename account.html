@@ -24,4 +24,4 @@ async function refreshSession(){const {data}=await supabase.auth.getSession();co
 $('signOut').addEventListener('click',async()=>{const {error}=await supabase.auth.signOut();$('authStatus').textContent=error?error.message:'Signed out.';setMode('login');await refreshSession();});
 if($('enablePush'))$('enablePush').addEventListener('click',async()=>{const el=$('notificationStatus');if(!('Notification'in window)){el.textContent='This browser does not support browser notifications.';return;}const permission=await Notification.requestPermission();if(permission==='granted'){el.textContent='Browser notifications are allowed. Push delivery will be activated after the notification service is configured.';new Notification('NEXORA notifications enabled',{body:'You can receive browser notifications on this device.'});}else{el.textContent='Notification permission was not granted. You can change it in your browser settings.';}});
 supabase.auth.onAuthStateChange(()=>refreshSession());refreshSession();setMode('signup');
-</script></body></html>
+</script><script type="module" src="./auth-nav.js"></script></body></html>
