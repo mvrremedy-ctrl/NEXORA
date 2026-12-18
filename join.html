@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08080d"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml">
+<meta name="description" content="Apply to become part of NEXORA — Building Beyond Tomorrow.">
+<title>Join NEXORA | Building Beyond Tomorrow</title>
+<style>
+:root{color-scheme:dark;--bg:#08080d;--panel:#12111b;--panel2:#191625;--text:#f6f3fc;--muted:#aaa4b8;--purple:#914cff;--line:#2b2638}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}
+header{border-bottom:1px solid #ffffff12;padding:16px 0;background:#08080df2;position:sticky;top:0;z-index:5}.brand{font-weight:850;letter-spacing:.18em;display:inline-flex;align-items:center;gap:10px}.mark{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(140deg,#c04cff,#641cff)}nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:#c5c0cf}nav a:hover{color:white}
+main{padding:55px 0 85px}.eyebrow{color:#bd8aff;font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.intro{max-width:700px;margin-bottom:32px}h1{font-size:clamp(38px,7vw,64px);line-height:1.05;letter-spacing:-.06em;margin:12px 0}h1 span{color:#a56aff}.intro p,.muted{color:var(--muted)}.roles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:28px 0}.role{padding:15px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#171522,#0e0d14)}.role b{display:block;font-size:14px}.role small{color:var(--muted);font-size:11px}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);gap:18px;align-items:start}.panel{padding:25px;border:1px solid var(--line);border-radius:17px;background:var(--panel)}.panel h2{margin:0 0 5px;font-size:21px}.form{display:grid;gap:15px;margin-top:20px}.field{display:grid;gap:7px}.field label{font-size:13px;font-weight:650;color:#ded8e9}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;background:#0b0a11;color:white;font:inherit;outline:none}.field textarea{min-height:110px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--purple)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:1px solid var(--purple);border-radius:10px;padding:12px 17px;background:var(--purple);color:white;font-weight:750;cursor:pointer}.btn:disabled{opacity:.55;cursor:wait}.status{min-height:24px;color:#c7a5ff;font-size:13px;margin-top:12px}.note{padding:14px;border:1px solid var(--line);border-radius:12px;background:#0e0d15;color:var(--muted);font-size:13px;margin-top:15px}.note b{color:white}.side-list{padding-left:18px;color:var(--muted);font-size:13px}.side-list li{margin:10px 0}.signed{font-size:13px;color:#c9b6e8}.signin{display:inline-block;margin-top:15px;color:#c59aff;font-weight:700}.check{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:12px}.check input{margin-top:4px;accent-color:var(--purple)}footer{border-top:1px solid #ffffff12;padding:25px 0;color:#817c8e;font-size:13px}
+@media(max-width:800px){.roles{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}@media(max-width:500px){.two{grid-template-columns:1fr}.panel{padding:19px}nav{gap:12px}}
+</style><link rel="stylesheet" href="./nexora-ui.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./index.html"><span class="mark">N</span>NEXORA</a><nav aria-label="Main navigation"><a href="./index.html">Home</a><a href="./about.html">About</a><a href="./ventures.html">Ventures</a><a href="./apps.html">Web Apps</a><a href="./join.html" aria-current="page">Join NEXORA</a><a href="./account.html">Account</a><a href="./contact.html">Contact</a></nav></div></header>
+<main class="wrap">
+<div class="intro"><div class="eyebrow">Build with us · Global applications</div><h1>Be part of what's <span>next.</span></h1><p>NEXORA is growing its community of builders, creators and collaborators. Tell us how you'd like to contribute. Applications are reviewed by the NEXORA team.</p></div>
+<div class="roles">
+<div class="role"><b>01 · Member</b><small>Community & participation</small></div>
+<div class="role"><b>02 · Developer</b><small>Software & technology</small></div>
+<div class="role"><b>03 · Team</b><small>Join or propose a team</small></div>
+<div class="role"><b>04 · Leadership</b><small>Lead projects & people</small></div>
+<div class="role"><b>05 · Partner</b><small>Advisors & collaborators</small></div>
+</div>
+<div class="layout">
+<section class="panel">
+<h2>Application form</h2><div class="muted" id="authHint">Checking your NEXORA account…</div>
+<div id="signedOut" class="note hidden">You need a NEXORA account to apply. <a class="signin" href="./account.html">Sign in or create an account ↗</a></div>
+<form class="form hidden" id="applicationForm">
+<div class="two">
+<div class="field"><label for="fullName">Full name *</label><input id="fullName" maxlength="100" required autocomplete="name" placeholder="Your full name"></div>
+<div class="field"><label for="country">Country *</label><input id="country" maxlength="80" required autocomplete="country-name" placeholder="Your country"></div>
+</div>
+<div class="field"><label for="applicationType">I want to apply as *</label><select id="applicationType" required><option value="">Choose a role</option><option value="member">General member</option><option value="developer">Developer</option><option value="team">Team / Department</option><option value="leadership">Leadership</option><option value="partner">Partner / Advisor</option></select></div>
+<div class="field"><label for="area">Area of interest / team</label><select id="area"><option value="">Choose an area (optional)</option><option>Software Development</option><option>Web Development</option><option>Mobile App Development</option><option>UI/UX & Graphic Design</option><option>AI & Research</option><option>Marketing & Community</option><option>Business & Operations</option><option>Project Management</option><option>Other</option></select></div>
+<div class="field"><label for="skills">Skills or experience</label><input id="skills" maxlength="500" placeholder="e.g. HTML, design, writing, teamwork"></div>
+<div class="field"><label for="portfolio">Portfolio, GitHub or LinkedIn (optional)</label><input id="portfolio" type="url" maxlength="300" placeholder="https://…"></div>
+<div class="field"><label for="motivation">Why would you like to join NEXORA? *</label><textarea id="motivation" maxlength="2000" required placeholder="Tell us about yourself and how you would like to contribute."></textarea></div>
+<label class="check"><input id="consent" type="checkbox" required><span>I confirm that the information above is accurate and agree that NEXORA may use it to review my application and contact me about it.</span></label>
+<button class="btn" id="submitButton" type="submit">Submit application</button>
+</form>
+<div class="status" id="formStatus" role="status" aria-live="polite"></div>
+</section>
+<aside class="panel"><div class="eyebrow">What happens next</div><h2>Clear and fair review.</h2><ol class="side-list"><li><b>Submit</b><br>Send your application using your NEXORA account.</li><li><b>Review</b><br>Our team reviews your interests, skills and application.</li><li><b>Decision</b><br>Your application status will be updated after review.</li><li><b>Welcome</b><br>If accepted, we'll contact you with the next steps.</li></ol><div class="note"><b>Important</b><br>Submitting an application does not guarantee membership, employment, a leadership position or a partnership. NEXORA will confirm any offer directly.</div><div class="note">Your application is private. Only you and authorized NEXORA administrators should be able to access it.</div></aside>
+</div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> NEXORA · Building Beyond Tomorrow.</div></footer>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const supabase=createClient('https://szuwxrfwlbzbpmyngqnq.supabase.co','sb_publishable_o3m5g5--niAvNNPxVzc7SA_j1vWKHYD');
+const $=id=>document.getElementById(id);let currentUser=null;
+$('year').textContent=new Date().getFullYear();
+async function refresh(){const {data,error}=await supabase.auth.getSession();if(error){$('authHint').textContent='Could not check your account. Please refresh.';return;}currentUser=data.session?.user||null;$('signedOut').classList.toggle('hidden',!!currentUser);$('applicationForm').classList.toggle('hidden',!currentUser);$('authHint').textContent=currentUser?'Signed in as '+(currentUser.email||'your NEXORA account'):'Sign in is required before applying.';if(currentUser&&!$('fullName').value)$('fullName').value=currentUser.user_metadata?.display_name||'';}
+$('applicationForm').addEventListener('submit',async e=>{e.preventDefault();if(!currentUser){$('formStatus').textContent='Please sign in first.';return;}const button=$('submitButton');button.disabled=true;button.textContent='Submitting…';$('formStatus').textContent='Sending your application securely…';
+const payload={user_id:currentUser.id,email:currentUser.email,full_name:$('fullName').value.trim(),country:$('country').value.trim(),application_type:$('applicationType').value,area_of_interest:$('area').value||null,skills:$('skills').value.trim()||null,portfolio_url:$('portfolio').value.trim()||null,motivation:$('motivation').value.trim(),status:'pending'};
+const {error}=await supabase.from('nexora_applications').insert(payload);
+button.disabled=false;button.textContent='Submit application';
+if(error){$('formStatus').textContent=error.code==='42P01'||error.code==='PGRST205'?'The application database is not set up yet. Please ask the NEXORA administrator to run the setup SQL in the repository.':error.message;return;}
+$('formStatus').textContent='Application submitted. Your status is Pending while the NEXORA team reviews it.';$('applicationForm').reset();if(currentUser.user_metadata?.display_name)$('fullName').value=currentUser.user_metadata.display_name;
+});
+supabase.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;refresh();});refresh();
+</script>
+<script>if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));</script>
+</body></html>
